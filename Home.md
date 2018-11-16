@@ -69,7 +69,13 @@ Funcs can be run on a certain date using the `"Func": ` tag in the `dates.json` 
 Funcs can be manually executed using the `func [filename]` command built-in to Safety-Steve (pending permanency).  
 Funcs can be run through Python code in Safety-Steve.py using the `handleFunc(msg, filename, channel=None)` function.  
   
-  
+### Example Func:
+Below is an example func file named `timesVoted.func`. It is executed through the `func timesVoted` command in Discord.  
+```
+scoreEntry<-readScores(msg.guild.id,msg.author.id)
+sentMessage<-say(msg,"You've voted"+|scoreEntry|[4]+"times!")
+react |sentMessage| "⬆"
+```
   
 # Directory hierarchy
 ```
