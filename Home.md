@@ -1,5 +1,10 @@
 Welcome to the Safety-Steve wiki!
 
+***
+
+[Func Documentation](https://github.com/GE0NE/Safety-Steve/wiki/Funcs)
+
+***
 
 # Directory hierarchy
 ```
